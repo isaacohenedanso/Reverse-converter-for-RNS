@@ -1,5 +1,4 @@
 module mux(in_A, in_B, in_C, in_D, in_E, in_F, sel, outp);
-parameter n = 3;
 input [7: 0] in_A, in_B, in_C, in_D, in_E, in_F;
 input [2: 0] sel;
 
